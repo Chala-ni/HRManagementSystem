@@ -1,0 +1,2 @@
+ID = 1 , Designation Name = HR manager
+ID = 2 , Designation Name = HR Assistant

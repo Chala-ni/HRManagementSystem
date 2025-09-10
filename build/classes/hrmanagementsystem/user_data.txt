@@ -1,0 +1,3 @@
+username=manager, password=manager123, jobPosition=HR Manager
+username=assistant, password=assistant123, jobPosition=HR Assistant
+username=HR, password=123, jobPosition=HR Manager
